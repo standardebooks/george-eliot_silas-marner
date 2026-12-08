@@ -38,21 +38,21 @@
 		<meta property="file-as" refines="#fulltitle">Silas Marner</meta>
 		<meta property="title-type" refines="#fulltitle">expanded</meta>
 		<dc:subject id="subject-1">England--Fiction</dc:subject>
-		<dc:subject id="subject-2">Domestic fiction</dc:subject>
-		<dc:subject id="subject-3">Fathers and daughters--Fiction</dc:subject>
-		<dc:subject id="subject-4">Adopted children--Fiction</dc:subject>
-		<dc:subject id="subject-5">Foundlings--Fiction</dc:subject>
-		<dc:subject id="subject-6">Weavers--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">Unknown</meta>
+		<dc:subject id="subject-2">Domestic fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh86004353</meta>
+		<dc:subject id="subject-3">Fathers and daughters--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2008103515</meta>
+		<dc:subject id="subject-4">Adopted children--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2007100650</meta>
+		<dc:subject id="subject-5">Foundlings--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh2008103470</meta>
+		<dc:subject id="subject-6">Weavers--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">sh2008113417</meta>
 		<meta property="schema:genre">Fiction</meta>
